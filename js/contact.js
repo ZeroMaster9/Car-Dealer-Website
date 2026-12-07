@@ -21,7 +21,7 @@
     if (!ok) return;
     var m = Zero.saveMessage({ first: fn.value.trim(), last: ln.value.trim(), how: form.how.value, contact: how.value.trim(), text: msg.value.trim() });
     var body = "From: " + m.first + " " + m.last + " (" + m.how + ": " + m.contact + ")\n\n" + m.text;
-    var mail = "mailto:Zero_Motores157999@gmail.com?subject=" + encodeURIComponent("Message " + m.id) + "&body=" + encodeURIComponent(body);
+    var mail = "mailto:contact@zeromotors.example?subject=" + encodeURIComponent("Message " + m.id) + "&body=" + encodeURIComponent(body);
     document.getElementById("cresult").innerHTML = '<div class="msg-ok">Thank you, ' + Zero.esc(m.first) + '. Your message is saved with reference <b>' + m.id + '</b>. This site has no mail server, so to deliver it to us <a href="' + Zero.esc(mail) + '">send it by email</a> (opens your mail app with the text filled in).</div>';
     sending = true; form.reset(); sending = false; document.getElementById("count").textContent = 0;
   });
