@@ -118,7 +118,7 @@
   }
   function footer() {
     return '<div class="foot"><div><h4>ZERO Motors</h4><ul><li><a href="view-our-cars.html">Our cars</a></li><li><a href="sign-up.html">Sign up</a></li><li><a href="about-us.html">About us</a></li></ul></div>' +
-      '<div><h4>Contact us</h4><ul><li><a href="mailto:ahmed217380@bue.edu.eg">Email</a></li><li><a href="tel:16424">Call 16424</a></li><li><a href="contact-us.html">Send a message</a></li></ul></div>' +
+      '<div><h4>Contact us</h4><ul><li><a href="mailto:Zero_Motores157999@gmail.com">Email</a></li><li><a href="tel:16424">Call 16424</a></li><li><a href="contact-us.html">Send a message</a></li></ul></div>' +
       '<div><h4>Follow us</h4><div class="social"><a href="https://www.youtube.com/channel/UCecsgHvtM78ZVf-9azMP2HQ" aria-label="YouTube"><i class="fab fa-youtube"></i></a>' +
       '<a href="https://www.facebook.com/MGMotorEgypt/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>' +
       '<a href="https://www.instagram.com/mgmotoregypt/?hl=en" aria-label="Instagram"><i class="fab fa-instagram"></i></a></div></div></div>' +
