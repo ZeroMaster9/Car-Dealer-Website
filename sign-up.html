@@ -1,44 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zero Motors | Sign up</title>
-    <link rel="icon" href="Images/download.png" type="image/png">
-    <link href="https://fonts.googleapis.com/css?family=Montserrat:500,600,700" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign in | Zero Motors MG Egypt</title>
+<meta name="description" content="Create a Zero Motors account to reserve a car and keep your reservations in one place.">
+<link rel="icon" href="Images/download.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
 </head>
 <body data-page="account">
-    <div id="site-header"></div>
-    <main>
-        <div class="narrow panel">
-            <div class="tabs" role="tablist">
-                <button role="tab" id="tab-up" aria-selected="true" aria-controls="form-up">Create account</button>
-                <button role="tab" id="tab-in" aria-selected="false" aria-controls="form-in">Sign in</button>
-            </div>
-            <form id="form-up" novalidate>
-                <div class="field"><label for="su-name">Your name</label><input id="su-name" autocomplete="name" required><div class="err"></div></div>
-                <div class="field"><label for="su-email">Email</label><input id="su-email" type="email" autocomplete="email" required placeholder="you@example.com"><div class="err"></div></div>
-                <div class="field"><label for="su-pass">Password</label><input id="su-pass" type="password" autocomplete="new-password" required placeholder="At least 8 characters"><div class="meter"><i id="meter"></i></div><div class="hint" id="meter-text">Use letters, numbers and a symbol.</div><div class="err"></div></div>
-                <div class="row2">
-                    <div class="field"><label for="su-age">Age</label><input id="su-age" type="number" min="18" max="100" value="18"><div class="hint">You must be 18 or older.</div><div class="err"></div></div>
-                    <div class="field"><label for="su-color">Favourite colour</label><input id="su-color" type="color" value="#e5333d"></div>
-                </div>
-                <button class="btn" type="submit" style="width:100%">Create account</button>
-            </form>
-            <form id="form-in" novalidate hidden>
-                <div class="field"><label for="si-email">Email</label><input id="si-email" type="email" autocomplete="email" required><div class="err"></div></div>
-                <div class="field"><label for="si-pass">Password</label><input id="si-pass" type="password" autocomplete="current-password" required><div class="err"></div></div>
-                <button class="btn" type="submit" style="width:100%">Sign in</button>
-            </form>
-            <p class="hint" style="margin-top:16px">Accounts are saved in this browser only. Passwords are hashed with SHA-256 and a random salt before they are stored.</p>
+<div id="site-header" class="site-head"></div>
+
+<main>
+  <section class="page-head">
+    <div class="wrap">
+      <div class="crumbs"><a href="index.html">Home</a> / Account</div>
+      <h1>Your account</h1>
+      <p>An account keeps your reservations in one place: which car, which showroom, which day, and a reference you can quote on the phone.</p>
+    </div>
+  </section>
+
+  <section class="section tight">
+    <div class="wrap">
+      <div class="narrow panel">
+        <div class="tabs" role="tablist">
+          <button role="tab" type="button" id="tab-up" aria-selected="true" aria-controls="form-up">Create account</button>
+          <button role="tab" type="button" id="tab-in" aria-selected="false" aria-controls="form-in">Sign in</button>
         </div>
-    </main>
-    <div id="site-footer"></div>
-    <noscript><p style="text-align:center;padding:16px">This site needs JavaScript for the menu, car list and accounts.</p></noscript>
-    <script src="js/data.js"></script>
-    <script src="js/app.js"></script>
-    <script src="js/auth.js"></script>
+        <form id="form-up" novalidate>
+          <div class="field"><label for="su-name">Your name</label><input id="su-name" autocomplete="name" required><div class="err"></div></div>
+          <div class="field"><label for="su-email">Email</label><input id="su-email" type="email" autocomplete="email" placeholder="you@example.com" required><div class="err"></div></div>
+          <div class="field"><label for="su-phone">Mobile (optional)</label><input id="su-phone" type="tel" autocomplete="tel" placeholder="01xxxxxxxxx"><div class="err"></div></div>
+          <div class="field"><label for="su-pass">Password</label><input id="su-pass" type="password" autocomplete="new-password" placeholder="At least 8 characters" required><div class="meter"><i id="meter"></i></div><div class="hint" id="meter-text">Use letters, numbers and a symbol.</div><div class="err"></div></div>
+          <button class="btn btn-block" type="submit">Create account</button>
+        </form>
+        <form id="form-in" novalidate hidden>
+          <div class="field"><label for="si-email">Email</label><input id="si-email" type="email" autocomplete="email" required><div class="err"></div></div>
+          <div class="field"><label for="si-pass">Password</label><input id="si-pass" type="password" autocomplete="current-password" required><div class="err"></div></div>
+          <button class="btn btn-block" type="submit">Sign in</button>
+        </form>
+        <p class="hint" style="margin-top:18px">This is a demo site. Accounts live in this browser only, and passwords are hashed with SHA-256 and a random salt before they are stored. Do not use a password you use anywhere else.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer" class="site-foot"></div>
+<noscript><p style="text-align:center;padding:16px">This site needs JavaScript for accounts.</p></noscript>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/auth.js"></script>
 </body>
 </html>

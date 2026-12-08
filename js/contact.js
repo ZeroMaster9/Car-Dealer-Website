@@ -1,28 +1,56 @@
+/* Contact page: validated form, saved in this browser with a reference. */
 (function () {
-  var form = document.getElementById("cform"), msg = document.getElementById("msg"), how = document.getElementById("how-val");
-  function err(el, m) { el.parentElement.querySelector(".err").textContent = m || ""; return !m; }
-  var sending = false, u = Zero.user();
-  if (u) { document.getElementById("fn").value = u.name.split(" ")[0]; document.getElementById("ln").value = u.name.split(" ").slice(1).join(" "); how.value = u.email; }
-  msg.addEventListener("input", function () { document.getElementById("count").textContent = msg.value.length; });
+  "use strict";
+  var form = document.getElementById("cform"), out = document.getElementById("cresult");
+  var msg = document.getElementById("msg"), how = document.getElementById("how-val"), count = document.getElementById("count");
+
+  msg.addEventListener("input", function () { count.textContent = msg.value.length; });
+
   form.addEventListener("change", function (e) {
     if (e.target.name !== "how") return;
     var mobile = e.target.value === "mobile";
-    how.type = mobile ? "tel" : "email"; how.value = ""; how.autocomplete = mobile ? "tel" : "email";
+    how.type = mobile ? "tel" : "email";
+    how.value = "";
+    how.setAttribute("autocomplete", mobile ? "tel" : "email");
     document.getElementById("how-label").textContent = mobile ? "Your mobile number" : "Your email";
   });
-  form.addEventListener("reset", function () { if (sending) return; setTimeout(function () { document.getElementById("count").textContent = 0; document.getElementById("cresult").innerHTML = ""; }, 0); });
+
+  form.addEventListener("reset", function () {
+    setTimeout(function () { count.textContent = "0"; }, 0);
+  });
+
   form.addEventListener("submit", function (e) {
     e.preventDefault();
-    var fn = document.getElementById("fn"), ln = document.getElementById("ln"), mobile = form.how.value === "mobile", ok = true;
-    ok = err(fn, fn.value.trim() ? "" : "Enter your first name.") && ok;
-    ok = err(ln, ln.value.trim() ? "" : "Enter your last name.") && ok;
-    ok = err(how, mobile ? (/^\+?[\d\s-]{8,15}$/.test(how.value.trim()) ? "" : "Enter a valid mobile number.") : (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(how.value.trim()) ? "" : "Enter a valid email.")) && ok;
-    ok = err(msg, msg.value.trim().length < 10 ? "Write at least 10 characters." : "") && ok;
+    var fn = document.getElementById("fn"), ln = document.getElementById("ln");
+    var mobile = form.how.value === "mobile";
+    var ok = true;
+    function setErr(el, m) {
+      var box = el.parentElement.querySelector(".err");
+      if (box) box.textContent = m || "";
+      if (m) ok = false;
+    }
+    setErr(fn, fn.value.trim() ? "" : "Enter your first name.");
+    setErr(ln, ln.value.trim() ? "" : "Enter your last name.");
+    setErr(how, mobile
+      ? (/^\+?[\d\s-]{8,15}$/.test(how.value.trim()) ? "" : "Enter a mobile number.")
+      : (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(how.value.trim()) ? "" : "Enter a valid email."));
+    setErr(msg, msg.value.trim().length < 10 ? "Write at least 10 characters." : "");
     if (!ok) return;
-    var m = Zero.saveMessage({ first: fn.value.trim(), last: ln.value.trim(), how: form.how.value, contact: how.value.trim(), text: msg.value.trim() });
-    var body = "From: " + m.first + " " + m.last + " (" + m.how + ": " + m.contact + ")\n\n" + m.text;
-    var mail = "mailto:contact@zeromotors.example?subject=" + encodeURIComponent("Message " + m.id) + "&body=" + encodeURIComponent(body);
-    document.getElementById("cresult").innerHTML = '<div class="msg-ok">Thank you, ' + Zero.esc(m.first) + '. Your message is saved with reference <b>' + m.id + '</b>. This site has no mail server, so to deliver it to us <a href="' + Zero.esc(mail) + '">send it by email</a> (opens your mail app with the text filled in).</div>';
-    sending = true; form.reset(); sending = false; document.getElementById("count").textContent = 0;
+
+    var rec = Zero.saveMessage({
+      kind: "contact", first: fn.value.trim(), last: ln.value.trim(),
+      how: form.how.value, contact: how.value.trim(),
+      subject: document.getElementById("subject").value, text: msg.value.trim()
+    });
+    var body = "From: " + rec.first + " " + rec.last + " (" + rec.how + ": " + rec.contact + ")\n" +
+      "About: " + rec.subject + "\n\n" + rec.text;
+    var mail = "mailto:contact@zeromotors.example?subject=" + encodeURIComponent(rec.subject + " (" + rec.id + ")") +
+      "&body=" + encodeURIComponent(body);
+
+    out.innerHTML = '<div class="msg-ok">Thank you, ' + Zero.esc(rec.first) + ". Your message is saved with reference <b>" + rec.id + "</b>. " +
+      'This demo has no mail server, so to send it for real <a href="' + Zero.esc(mail) + '">open it in your mail app</a>.</div>';
+    form.reset();
+    count.textContent = "0";
+    Zero.toast("Message " + rec.id + " saved.", "ok");
   });
 })();

@@ -1,11 +1,158 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="refresh" content="0; url=zero-motors-home-page.html">
-    <title>Zero Motors</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zero Motors | MG cars in Egypt</title>
+<meta name="description" content="Zero Motors, an MG dealer in Egypt: the full MG line-up, prices, finance estimates, test drives and service across three showrooms in Cairo and Giza.">
+<link rel="icon" href="Images/download.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
-    <a href="zero-motors-home-page.html">Go to the Zero Motors home page</a>
+<body data-page="home">
+<div id="site-header" class="site-head"></div>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <h1 class="sr-only">Zero Motors: MG cars, prices and test drives in Egypt</h1>
+      <div class="hero-slides" id="hero-slides" aria-live="polite"></div>
+      <div class="hero-nav">
+        <div class="hero-dots" id="hero-dots"></div>
+        <div class="hero-arrows">
+          <button type="button" id="hero-prev" aria-label="Previous model">&#8249;</button>
+          <button type="button" id="hero-next" aria-label="Next model">&#8250;</button>
+        </div>
+        <div class="hero-meta">
+          <span>8 models</span><span>3 showrooms</span><span>Service centre in Cairo &amp; Giza</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">The line-up</span>
+          <h2>Every MG, one page.</h2>
+          <p>Eight models, from the MG GT at EGP 1.18M to the Cyberster. Prices are the published starting prices for Egypt in December 2026.</p>
+        </div>
+        <a class="link-arrow" href="view-our-cars.html">Compare all models &rarr;</a>
+      </div>
+      <div class="lineup" id="lineup"></div>
+    </div>
+  </section>
+
+  <section class="section grey">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Why Zero Motors</span>
+          <h2>Buying a car should not need a translator.</h2>
+        </div>
+      </div>
+      <div class="feats">
+        <div class="feat reveal"><span class="num">01</span><h3>One price, written down</h3><p>The retail price, the paint, the registration estimate and the documentation fee, added up before you walk in.</p></div>
+        <div class="feat reveal"><span class="num">02</span><h3>Finance prepared with you</h3><p>Instalments up to seven years through partner banks. We fill the file at the showroom, not over the phone.</p></div>
+        <div class="feat reveal"><span class="num">03</span><h3>Test drive any model</h3><p>Thirty minutes on the road with the car you are actually considering, at the showroom nearest to you.</p></div>
+        <div class="feat reveal"><span class="num">04</span><h3>Service under the same roof</h3><p>Genuine MG parts and trained technicians in our own workshop, with a booking you can make online.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Two cars worth the trip</span>
+          <h2>The flagship and the halo car.</h2>
+          <p>The MG7 is the sedan people cross the city for. The Cyberster is the one they photograph.</p>
+        </div>
+      </div>
+      <div class="flagship" id="flagship"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Offers &amp; finance</span>
+          <h2>Ways to get into one this month.</h2>
+        </div>
+        <a class="link-arrow" href="offers.html">Estimate a monthly payment &rarr;</a>
+      </div>
+      <div class="offers" id="offers"></div>
+    </div>
+  </section>
+
+  <section class="section grey">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow mono" style="color:var(--red)">Service &amp; parts</span>
+        <h2 style="margin-top:10px">The car comes back the way it left.</h2>
+        <p class="muted" style="margin-top:14px">Periodic maintenance on the MG schedule, brakes, air conditioning, diagnostics and body work, with genuine parts and a written report of what was done.</p>
+        <ul class="bullets">
+          <li>Book online and pick a showroom and a day</li>
+          <li>Trained technicians on the MG diagnostic tool</li>
+          <li>Genuine MG parts, priced before the work starts</li>
+        </ul>
+        <div style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn" href="service.html">Book a service</a>
+          <a class="btn btn-line" href="contact-us.html">Ask about parts</a>
+        </div>
+      </div>
+      <div class="art"><img src="Images/models/hs.png" alt="MG HS" class="art-img"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Showrooms</span>
+          <h2>Three places to see one in person.</h2>
+          <p>Sheraton and 6th of October have a service centre attached. Madinaty is open later, seven days a week.</p>
+        </div>
+        <a class="link-arrow" href="locations.html">All showrooms &rarr;</a>
+      </div>
+      <div class="branches" id="branches"></div>
+    </div>
+  </section>
+
+  <section class="section grey">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Questions</span>
+          <h2>What people ask before they come in.</h2>
+        </div>
+      </div>
+      <div class="faq" id="faq"></div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <div>
+        <h2>Come and drive one.</h2>
+        <p>Pick a model and a showroom. Thirty minutes, no pressure, no deposit.</p>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn" href="view-our-cars.html?book=1">Book a test drive</a>
+        <a class="btn btn-ghost" href="tel:16424">Call 16424</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer" class="site-foot"></div>
+<noscript><p style="text-align:center;padding:16px">This site needs JavaScript for the model line-up, the price calculator and accounts.</p></noscript>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/home.js"></script>
 </body>
 </html>

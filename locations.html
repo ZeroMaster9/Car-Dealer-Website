@@ -1,25 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zero Motors | Locations</title>
-    <link rel="icon" href="Images/download.png" type="image/png">
-    <link href="https://fonts.googleapis.com/css?family=Montserrat:500,600,700" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Showrooms | Zero Motors MG Egypt</title>
+<meta name="description" content="Zero Motors showrooms in Sheraton, 6th of October and Madinaty, with opening hours, maps and test drive booking.">
+<link rel="icon" href="Images/download.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
 </head>
 <body data-page="locations">
-    <div id="site-header"></div>
-    <main>
-        <h1>Our locations</h1>
-        <p class="lead">Visit one of our branches. Choose Reserve on a car and pick the branch you want.</p>
-        <div class="branches" id="branches"></div>
-    </main>
-    <div id="site-footer"></div>
-    <noscript><p style="text-align:center;padding:16px">This site needs JavaScript for the menu, car list and accounts.</p></noscript>
-    <script src="js/data.js"></script>
-    <script src="js/app.js"></script>
-    <script src="js/locations.js"></script>
+<div id="site-header" class="site-head"></div>
+
+<main>
+  <section class="page-head">
+    <div class="wrap">
+      <div class="crumbs"><a href="index.html">Home</a> / Showrooms</div>
+      <h1>Showrooms</h1>
+      <p>Three places to see the cars, two with a workshop attached. Pick the one nearest to you, or book a test drive and we will have the car ready.</p>
+    </div>
+  </section>
+
+  <section class="section tight">
+    <div class="wrap">
+      <div class="branches" id="branches"></div>
+    </div>
+  </section>
+
+  <section class="section grey">
+    <div class="wrap mcols">
+      <div>
+        <h2>Workshops</h2>
+        <p class="muted" style="margin-top:12px">Service is at Sheraton and 6th of October. Both run the MG diagnostic tool and hold genuine parts for the range.</p>
+        <ul class="bullets" style="margin-top:20px">
+          <li>Saturday to Thursday, 9:00 to 18:00</li>
+          <li>Book online or call 16424</li>
+          <li>Courtesy car on jobs that take more than a day, when one is free</li>
+        </ul>
+        <a class="btn" href="service.html" style="margin-top:24px">Book a service</a>
+      </div>
+      <div class="panel">
+        <h3>Come in for a test drive</h3>
+        <p class="muted" style="font-size:0.92rem;margin-top:10px">Thirty minutes with the car you are considering. Bring your licence; we bring the car.</p>
+        <table class="specs-table" style="margin-top:18px">
+          <tr><th>Hotline</th><td><a href="tel:16424" style="color:var(--red)">16424</a></td></tr>
+          <tr><th>Sales hours</th><td>Sat–Thu 10:00–21:00</td></tr>
+          <tr><th>Friday</th><td>14:00–21:00</td></tr>
+          <tr><th>Email</th><td><a href="mailto:contact@zeromotors.example">contact@zeromotors.example</a></td></tr>
+        </table>
+        <a class="btn btn-block" href="view-our-cars.html?book=1" style="margin-top:18px">Book a test drive</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <div><h2>Not sure which showroom?</h2><p>Call the hotline and tell us where you are. We will point you at the nearest one with the model you want.</p></div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn" href="tel:16424">Call 16424</a>
+        <a class="btn btn-ghost" href="contact-us.html">Send a message</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer" class="site-foot"></div>
+<noscript><p style="text-align:center;padding:16px">This site needs JavaScript for the showroom list.</p></noscript>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/locations.js"></script>
 </body>
 </html>
