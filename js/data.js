@@ -63,19 +63,19 @@ window.ZERO_FEES = { registration: 2500, documentation: 1500 };
 window.ZERO_BRANCHES = [
   {
     name: "Sheraton", city: "Cairo", area: "Sheraton, Heliopolis",
-    address: "Sheraton Al Matar, Cairo", phone: "16424",
+    address: "Sheraton Al Matar, Cairo", phone: "00000",
     hours: "Sat–Thu 10:00–21:00 · Fri 14:00–21:00",
     map: "https://goo.gl/maps/vkxqvgUBnvs4s43k7", service: true
   },
   {
     name: "6th of October", city: "Giza", area: "6th of October City",
-    address: "Central Axis, 6th of October City, Giza", phone: "16424",
+    address: "Central Axis, 6th of October City, Giza", phone: "00000",
     hours: "Sat–Thu 10:00–21:00 · Fri 14:00–21:00",
     map: "https://goo.gl/maps/NWZa1Ek6LxRiAWRx6", service: true
   },
   {
     name: "Madinaty", city: "New Cairo", area: "Madinaty, New Cairo",
-    address: "Open Air Mall, Madinaty, New Cairo", phone: "16424",
+    address: "Open Air Mall, Madinaty, New Cairo", phone: "00000",
     hours: "Sat–Thu 10:00–22:00 · Fri 14:00–22:00",
     map: "https://goo.gl/maps/otmE6QzQYfTnzuss5", service: false
   }

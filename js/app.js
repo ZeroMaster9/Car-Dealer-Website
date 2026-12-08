@@ -162,7 +162,7 @@
       : '<a class="btn btn-line btn-sm" href="sign-up.html?mode=signin">Sign in</a>';
     return '' +
       '<div class="util"><div class="wrap">' +
-        '<span>Hotline <a href="tel:16424">16424</a></span><span class="sep hide-sm"></span>' +
+        '<span>Hotline <a href="tel:00000">00000</a></span><span class="sep hide-sm"></span>' +
         '<span class="hide-sm">Sat&ndash;Thu 10:00&ndash;21:00</span><span class="spacer"></span>' +
         '<a href="locations.html">3 showrooms in Cairo &amp; Giza</a><span class="sep hide-sm"></span>' +
         '<a href="service.html" class="hide-sm">Book a service</a>' +
@@ -191,7 +191,7 @@
       '<div class="wrap"><div class="foot-grid">' +
         '<div class="about"><a class="foot-brand" href="index.html"><img src="Images/download.png" alt="">ZERO<em style="font-style:normal;color:#ff7285">Motors</em></a>' +
           "<p>An independent demo dealership site for MG in Egypt: three showrooms, a service centre and the full MG line-up, from the MG GT to the Cyberster. A portfolio build, not affiliated with MG.</p>" +
-          '<p style="margin-top:16px"><a href="tel:16424" style="color:#fff;font-weight:600">Hotline 16424</a><br><a href="mailto:contact@zeromotors.example">contact@zeromotors.example</a></p></div>' +
+          '<p style="margin-top:16px"><a href="tel:00000" style="color:#fff;font-weight:600">Hotline 00000</a><br><a href="mailto:contact@zeromotors.example">contact@zeromotors.example</a></p></div>' +
         "<div><h4>Models</h4><ul>" + models + "</ul></div>" +
         "<div><h4>Buy &amp; own</h4><ul>" +
           '<li><a href="view-our-cars.html">All models</a></li>' +
@@ -209,9 +209,9 @@
         "</ul></div>" +
       "</div>" +
       '<div class="foot-bottom"><span>&copy; 2026 Zero Motors. An independent demo dealership site built with plain HTML, CSS and JavaScript, not affiliated with MG.</span>' +
-        '<span class="social"><a href="https://www.facebook.com/MGMotorEgypt/" target="_blank" rel="noopener" aria-label="Facebook">FB</a>' +
-        '<a href="https://www.instagram.com/mgmotoregypt/" target="_blank" rel="noopener" aria-label="Instagram">IG</a>' +
-        '<a href="https://www.youtube.com/channel/UCecsgHvtM78ZVf-9azMP2HQ" target="_blank" rel="noopener" aria-label="YouTube">YT</a></span>' +
+        '<span class="social"><a href="#" aria-label="Facebook (demo placeholder)" title="Demo placeholder">FB</a>' +
+        '<a href="#" aria-label="Instagram (demo placeholder)" title="Demo placeholder">IG</a>' +
+        '<a href="#" aria-label="YouTube (demo placeholder)" title="Demo placeholder">YT</a></span>' +
       "</div></div>";
   }
 
