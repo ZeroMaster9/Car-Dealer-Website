@@ -1,47 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zero Motors | Contact us</title>
-    <link rel="icon" href="Images/download.png" type="image/png">
-    <link href="https://fonts.googleapis.com/css?family=Montserrat:500,600,700" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Zero Motors MG Egypt</title>
+<meta name="description" content="Talk to Zero Motors: hotline 16424, email, or a message from this page about a model, finance, a trade-in or service.">
+<link rel="icon" href="Images/download.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
 </head>
 <body data-page="contact">
-    <div id="site-header"></div>
-    <main>
-        <h1>Contact us</h1>
-        <p class="lead">Let's start a conversation.</p>
-        <div style="display:grid;grid-template-columns:1.4fr 1fr;gap:24px" class="cgrid">
-            <form class="panel" id="cform" novalidate>
-                <div class="row2">
-                    <div class="field"><label for="fn">First name</label><input id="fn" autocomplete="given-name" required><div class="err"></div></div>
-                    <div class="field"><label for="ln">Last name</label><input id="ln" autocomplete="family-name" required><div class="err"></div></div>
-                </div>
-                <div class="field"><label>Preferred way of contact</label>
-                    <label class="cmp"><input type="radio" name="how" value="email" checked> Email</label>
-                    <label class="cmp"><input type="radio" name="how" value="mobile"> Mobile</label>
-                </div>
-                <div class="field" id="howwrap"><label for="how-val" id="how-label">Your email</label><input id="how-val" type="email" required><div class="err"></div></div>
-                <div class="field"><label for="msg">Your message</label><textarea id="msg" rows="6" maxlength="1000" required></textarea><div class="hint"><span id="count">0</span> / 1000</div><div class="err"></div></div>
-                <button class="btn" type="submit">Send message</button>
-                <button class="btn btn-ghost" type="reset">Clear</button>
-                <div id="cresult" style="margin-top:16px"></div>
-            </form>
-            <div class="panel">
-                <h2>Reach us directly</h2>
-                <p>Email: <a href="mailto:contact@zeromotors.example">contact@zeromotors.example</a></p>
-                <p>Hotline: <a href="tel:16424">16424</a></p>
-                <p class="hint">WITH ZERO MOTORS THERE ARE NO LIMITS</p>
-            </div>
+<div id="site-header" class="site-head"></div>
+
+<main>
+  <section class="page-head">
+    <div class="wrap">
+      <div class="crumbs"><a href="index.html">Home</a> / Contact</div>
+      <h1>Talk to us</h1>
+      <p>A question about a model, the finance, a trade-in or a part. The hotline answers fastest; the form gets you a written reply.</p>
+    </div>
+  </section>
+
+  <section class="section tight">
+    <div class="wrap mcols">
+      <form class="panel" id="cform" novalidate>
+        <h3 style="margin-bottom:18px">Send a message</h3>
+        <div class="row2">
+          <div class="field"><label for="fn">First name</label><input id="fn" autocomplete="given-name" required><div class="err"></div></div>
+          <div class="field"><label for="ln">Last name</label><input id="ln" autocomplete="family-name" required><div class="err"></div></div>
         </div>
-    </main>
-    <div id="site-footer"></div>
-    <noscript><p style="text-align:center;padding:16px">This site needs JavaScript for the menu, car list and accounts.</p></noscript>
-    <script src="js/data.js"></script>
-    <script src="js/app.js"></script>
-    <script src="js/contact.js"></script>
+        <div class="field"><label for="subject">What is it about</label>
+          <select id="subject">
+            <option>A model in the range</option>
+            <option>Finance and instalments</option>
+            <option>A trade-in valuation</option>
+            <option>Service and parts</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>How should we reply</label>
+          <label class="cmpbox" style="margin-bottom:6px"><input type="radio" name="how" value="email" checked> Email</label>
+          <label class="cmpbox"><input type="radio" name="how" value="mobile"> Mobile</label>
+        </div>
+        <div class="field"><label for="how-val" id="how-label">Your email</label><input id="how-val" type="email" required><div class="err"></div></div>
+        <div class="field"><label for="msg">Your message</label><textarea id="msg" rows="6" maxlength="1000" required></textarea><div class="hint"><span id="count">0</span> / 1000</div><div class="err"></div></div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn" type="submit">Send message</button>
+          <button class="btn btn-line" type="reset">Clear</button>
+        </div>
+        <div id="cresult" style="margin-top:18px"></div>
+      </form>
+
+      <div>
+        <h2>Reach us directly</h2>
+        <table class="specs-table" style="margin-top:18px">
+          <tr><th>Hotline</th><td><a href="tel:16424" style="color:var(--red);font-weight:700">16424</a></td></tr>
+          <tr><th>Email</th><td><a href="mailto:contact@zeromotors.example">contact@zeromotors.example</a></td></tr>
+          <tr><th>Sales hours</th><td>Sat–Thu 10:00–21:00</td></tr>
+          <tr><th>Friday</th><td>14:00–21:00</td></tr>
+          <tr><th>Workshops</th><td>Sat–Thu 9:00–18:00</td></tr>
+        </table>
+        <div class="panel grey" style="margin-top:24px">
+          <h3 style="font-size:1rem">Showrooms</h3>
+          <ul class="bullets" style="margin-top:14px">
+            <li>Sheraton, Heliopolis &middot; sales and workshop</li>
+            <li>Central Axis, 6th of October &middot; sales and workshop</li>
+            <li>Open Air Mall, Madinaty &middot; sales</li>
+          </ul>
+          <a class="link-arrow" href="locations.html" style="margin-top:14px;display:inline-flex">Maps and hours &rarr;</a>
+        </div>
+        <p class="hint" style="margin-top:20px">This is a demo site built for a portfolio. Messages are stored in this browser, not delivered to a showroom.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer" class="site-foot"></div>
+<noscript><p style="text-align:center;padding:16px">This site needs JavaScript for the contact form.</p></noscript>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/contact.js"></script>
 </body>
 </html>

@@ -1,36 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zero Motors | About us</title>
-    <link rel="icon" href="Images/download.png" type="image/png">
-    <link href="https://fonts.googleapis.com/css?family=Montserrat:500,600,700" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About us | Zero Motors MG Egypt</title>
+<meta name="description" content="Zero Motors is an MG dealer in Egypt: three showrooms, two workshops and twenty years of selling and servicing cars.">
+<link rel="icon" href="Images/download.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
 </head>
 <body data-page="about">
-    <div id="site-header"></div>
-    <main>
-        <h1>About us</h1>
-        <p class="lead">We are an authorized agent for car trading. Our branches are all around Egypt. We have 20 years of experience in this field, since 2010.</p>
-        <section class="stats">
-            <div class="stat"><b>20</b><span>years of experience</span></div>
-            <div class="stat"><b>50</b><span>branches, one in every governorate</span></div>
-            <div class="stat"><b>1000s</b><span>successful deals with our clients</span></div>
-        </section>
-        <h2>Questions people ask</h2>
-        <div class="faq">
-            <details><summary>How do I reserve a car?</summary><p>Create an account, open Our Cars, pick a model and choose Reserve. Pick a branch and a visit date and we save the reservation under your account.</p></details>
-            <details><summary>What does the price include?</summary><p>The calculator on each car shows the retail price, registration fee, first year vehicle excise duty and your paint choice.</p></details>
-            <details><summary>Can I change or cancel a reservation?</summary><p>Yes. Open My account and cancel it, then reserve again.</p></details>
-            <details><summary>Where are your branches?</summary><p>See the <a href="locations.html">locations page</a>.</p></details>
-        </div>
-    </main>
-    <div id="site-footer"></div>
-    <noscript><p style="text-align:center;padding:16px">This site needs JavaScript for the menu, car list and accounts.</p></noscript>
-    <script src="js/data.js"></script>
-    <script src="js/app.js"></script>
+<div id="site-header" class="site-head"></div>
 
+<main>
+  <section class="page-head">
+    <div class="wrap">
+      <div class="crumbs"><a href="index.html">Home</a> / About</div>
+      <h1>Twenty years of cars, three showrooms.</h1>
+      <p>Zero Motors sells and services MG in Egypt. The point of the place is simple: the price you are quoted is the price you pay, and the car comes back from service the way it left.</p>
+    </div>
+  </section>
+
+  <section class="section tight">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow mono" style="color:var(--red)">Who we are</span>
+        <h2 style="margin-top:12px">A dealer, not a marketplace.</h2>
+        <p class="muted" style="margin-top:16px">We buy the cars from MG, we sell them ourselves and we service them in our own workshops. One company from the first test drive to the third service, which is why the paperwork and the price are the same in all three branches.</p>
+        <p class="muted" style="margin-top:14px">The team is sales, finance and workshop: fourteen people in Sheraton, nine in 6th of October and six in Madinaty.</p>
+        <div class="badges" style="margin-top:22px">
+          <span class="badge solid">Authorised MG dealer</span>
+          <span class="badge">Genuine parts</span>
+          <span class="badge">Finance desk</span>
+          <span class="badge">Trade-in</span>
+        </div>
+      </div>
+      <div class="art"><img src="Images/models/mg7.webp" alt="MG7"></div>
+    </div>
+  </section>
+
+  <section class="section grey">
+    <div class="wrap">
+      <div class="feats">
+        <div class="feat reveal"><span class="num">20 years</span><h3>Selling cars in Egypt</h3><p>Two decades of showrooms, paperwork and repeat customers.</p></div>
+        <div class="feat reveal"><span class="num">3</span><h3>Showrooms</h3><p>Sheraton, 6th of October and Madinaty.</p></div>
+        <div class="feat reveal"><span class="num">2</span><h3>Workshops</h3><p>With the MG diagnostic tool and genuine parts on the shelf.</p></div>
+        <div class="feat reveal"><span class="num">8</span><h3>Models in the range</h3><p>From the MG GT to the Cyberster.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head"><div><span class="eyebrow">Questions</span><h2>What people ask.</h2></div></div>
+      <div class="faq" id="faq"></div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <div><h2>Come and see the place.</h2><p>Any showroom, any day but Friday morning. The coffee is free and the pressure is not applied.</p></div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn" href="locations.html">Find a showroom</a>
+        <a class="btn btn-ghost" href="contact-us.html">Send a message</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer" class="site-foot"></div>
+<noscript><p style="text-align:center;padding:16px">This site needs JavaScript for the questions and the model list.</p></noscript>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  document.getElementById("faq").innerHTML = window.ZERO_FAQ.map(function (f) {
+    return "<details><summary>" + Zero.esc(f.q) + "</summary><p>" + Zero.esc(f.a) + "</p></details>";
+  }).join("");
+});
+</script>
 </body>
 </html>

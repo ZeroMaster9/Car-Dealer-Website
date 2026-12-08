@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Model | Zero Motors MG Egypt</title>
+<meta name="description" content="Specifications, price and a monthly payment estimate for the MG models sold at Zero Motors in Egypt.">
+<link rel="icon" href="Images/download.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="model">
+<div id="site-header" class="site-head"></div>
+
+<main>
+  <div class="page-head">
+    <div class="wrap">
+      <div class="crumbs"><a href="index.html">Home</a> / <a href="view-our-cars.html">Models</a> / <span id="crumb">Model</span></div>
+      <div id="mhead"></div>
+    </div>
+  </div>
+
+  <section class="section tight">
+    <div class="wrap split" id="mhero"></div>
+  </section>
+
+  <section class="section grey">
+    <div class="wrap mcols">
+      <div>
+        <h2>Key specifications</h2>
+        <p class="muted" style="margin:10px 0 22px">Published figures for the model in Egypt. Equipment varies by trim; the showroom has the full list.</p>
+        <table class="specs-table" id="mspecs"></table>
+      </div>
+      <div class="panel" id="mcalc">
+        <h3>Estimate a payment</h3>
+        <p class="hint" style="margin:8px 0 20px">Indicative only. The real offer comes from the bank, at the showroom.</p>
+        <div class="field"><label for="paint">Paint</label><select id="paint"></select></div>
+        <div class="row2">
+          <div class="field"><label for="down">Down payment: <span id="downv">20</span>%</label><input id="down" type="range" min="0" max="80" step="5" value="20"></div>
+          <div class="field"><label for="yrs">Years</label><select id="yrs"><option>2</option><option>3</option><option selected>5</option><option>7</option></select></div>
+        </div>
+        <div class="field"><label for="rate">Yearly interest rate (%)</label><input id="rate" type="number" min="0" max="60" step="0.5" value="22"></div>
+        <table class="sum" id="sum"></table>
+        <div style="display:grid;gap:10px;margin-top:18px">
+          <a class="btn btn-block" id="cta-drive" href="view-our-cars.html?book=1">Book a test drive</a>
+          <a class="btn btn-line btn-block" id="cta-reserve" href="view-our-cars.html">Reserve this model</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><span class="eyebrow">Also in the range</span><h2>Other models</h2></div>
+        <a class="link-arrow" href="view-our-cars.html">All models &rarr;</a>
+      </div>
+      <div class="lineup" id="mothers"></div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <div><h2>See it in person.</h2><p>Three showrooms in Cairo and Giza. Thirty minutes on the road with the car.</p></div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn" id="cta-drive2" href="view-our-cars.html?book=1">Book a test drive</a>
+        <a class="btn btn-ghost" href="tel:16424">Call 16424</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer" class="site-foot"></div>
+<noscript><p style="text-align:center;padding:16px">This site needs JavaScript for the model details and the payment estimate.</p></noscript>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/model.js"></script>
+</body>
+</html>

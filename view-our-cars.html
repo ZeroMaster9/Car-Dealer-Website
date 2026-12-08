@@ -1,35 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zero Motors | Our cars</title>
-    <link rel="icon" href="Images/download.png" type="image/png">
-    <link href="https://fonts.googleapis.com/css?family=Montserrat:500,600,700" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All models | Zero Motors MG Egypt</title>
+<meta name="description" content="Compare the MG line-up in Egypt: prices, engines, power and seats for every model, with a price calculator and a reservation for each one.">
+<link rel="icon" href="Images/download.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
 </head>
-<body data-page="cars">
-    <div id="site-header"></div>
-    <main>
-        <h1>Our cars</h1>
-        <p class="lead">Compare the line-up, price your options and reserve a car. Prices are the 2021 base-model prices.</p>
-        <form class="toolbar" id="filters" onsubmit="return false">
-            <div><label for="q">Search</label><input id="q" type="search" placeholder="Name or type, for example SUV"></div>
-            <div><label for="type">Type</label><select id="type"><option value="">All</option><option>Sedan</option><option>SUV</option></select></div>
-            <div><label for="max">Max price</label><select id="max"><option value="">Any</option><option value="250000">Up to EGP 250,000</option><option value="300000">Up to EGP 300,000</option><option value="350000">Up to EGP 350,000</option></select></div>
-            <div><label for="sort">Sort by</label><select id="sort"><option value="price-asc">Price, low to high</option><option value="price-desc">Price, high to low</option><option value="power">Power</option><option value="speed">Top speed</option><option value="battery">Battery capacity</option></select></div>
-        </form>
-        <div class="grid" id="cars"></div>
-        <p class="hint" style="margin-top:24px">Metallic paint costs an additional EGP 545 and Tri-Coat paint EGP 695, including VAT, for all cars. Prices correct at time of publishing, August 2021.</p>
-        <div class="compare-bar" id="cmpbar"><span id="cmptext"></span><button class="btn btn-small" id="cmpgo">Compare</button><button class="btn btn-small btn-ghost" id="cmpclear">Clear</button></div>
+<body data-page="models">
+<div id="site-header" class="site-head"></div>
 
-        <dialog id="dlg"></dialog>
-    </main>
-    <div id="site-footer"></div>
-    <noscript><p style="text-align:center;padding:16px">This site needs JavaScript for the menu, car list and accounts.</p></noscript>
-    <script src="js/data.js"></script>
-    <script src="js/app.js"></script>
-    <script src="js/cars.js"></script>
+<main>
+  <section class="page-head">
+    <div class="wrap">
+      <div class="crumbs"><a href="index.html">Home</a> / Models</div>
+      <h1>The line-up</h1>
+      <p>Eight models, priced from EGP 1,175,000. Filter by body type or budget, compare up to three side by side, and price the one you want with the paint and the fees that go with it.</p>
+    </div>
+  </section>
+
+  <section class="section tight">
+    <div class="wrap">
+      <form class="filters" id="filters" onsubmit="return false">
+        <div class="field">
+          <label for="q">Search</label>
+          <input id="q" type="search" placeholder="MG7, SUV, hybrid">
+        </div>
+        <div class="field">
+          <label for="body">Body</label>
+          <select id="body">
+            <option value="">All</option>
+            <option>Sedan</option><option>SUV</option><option>MPV</option><option>Roadster</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="fuel">Fuel</label>
+          <select id="fuel">
+            <option value="">All</option>
+            <option>Petrol</option><option>Hybrid</option><option>Electric</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="max">Max price</label>
+          <select id="max">
+            <option value="">Any</option>
+            <option value="1300000">Up to EGP 1.3M</option>
+            <option value="1500000">Up to EGP 1.5M</option>
+            <option value="1800000">Up to EGP 1.8M</option>
+            <option value="2000000">Up to EGP 2.0M</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="sort">Sort</label>
+          <select id="sort">
+            <option value="price-asc">Price, low to high</option>
+            <option value="price-desc">Price, high to low</option>
+            <option value="power">Power</option>
+            <option value="name">Name</option>
+          </select>
+        </div>
+      </form>
+
+      <div class="listhead">
+        <span class="count" id="count"></span>
+        <span class="hint" style="margin:0">Prices are the published starting prices for Egypt, December 2026.</span>
+      </div>
+
+      <div class="cars" id="cars"></div>
+
+      <p class="hint" style="margin-top:26px">Paint is extra: metallic EGP 12,000 and tri-coat EGP 18,000. The calculator also adds a registration and plates estimate and the documentation fee. The final invoice is issued at the showroom.</p>
+
+      <div class="compare-bar" id="cmpbar">
+        <span id="cmptext"></span>
+        <button class="btn btn-sm" id="cmpgo" type="button">Compare</button>
+        <button class="btn btn-sm btn-ghost" id="cmpclear" type="button">Clear</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog id="dlg"></dialog>
+<div id="site-footer" class="site-foot"></div>
+<noscript><p style="text-align:center;padding:16px">This site needs JavaScript for the model list, the price calculator and reservations.</p></noscript>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/cars.js"></script>
 </body>
 </html>
