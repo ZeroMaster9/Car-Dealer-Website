@@ -57,7 +57,7 @@
           "</div>" +
           '<p class="muted" style="font-size:0.86rem">' + Zero.esc(m.tagline) + "</p>" +
           specs(m) +
-          '<div class="price">' + money(m.price) + ' <span class="hint" style="font-weight:500">from</span></div>' +
+          '<div class="price"><span class="hint" style="font-weight:500;margin:0 4px 0 0">from</span>' + money(m.price) + '</div>' +
           '<label class="cmpbox"><input type="checkbox" data-cmp="' + m.id + '"' + (picked.indexOf(m.id) > -1 ? " checked" : "") + "> Add to compare</label>" +
           '<div class="acts"><button class="btn btn-line" type="button" data-price="' + m.id + '">Price it</button>' +
           '<button class="btn" type="button" data-reserve="' + m.id + '">Reserve</button></div>' +

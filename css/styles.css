@@ -102,6 +102,7 @@ p { margin: 0; }
 .brand small { display: block; font-size: 0.55rem; letter-spacing: 0.22em; color: var(--muted); font-weight: 600; white-space: nowrap; }
 .nav { display: flex; align-items: center; gap: 2px; flex: 1; }
 .nav > ul { display: flex; align-items: center; gap: 2px; list-style: none; margin: 0; padding: 0; }
+.nav-cta { display: none; }
 .nav a.navlink, .nav button.navlink {
   display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;
   background: none; border: 0; font: inherit; font-size: 0.87rem; font-weight: 600; color: var(--text);
@@ -427,6 +428,7 @@ dialog::backdrop { background: rgba(10, 12, 16, 0.6); }
   .nav.open { display: flex; }
   .nav > ul { flex-direction: column; align-items: stretch; gap: 0; }
   .nav a.navlink, .nav button.navlink { padding: 14px 0; border-bottom: 1px solid var(--line); justify-content: space-between; width: 100%; }
+  .nav-cta { display: block; padding-top: 14px; }
   .models-panel { position: static; width: auto; display: none; box-shadow: none; border: 0; border-radius: 0; padding: 6px 0 12px; grid-template-columns: 1fr; }
   .models.open .models-panel { display: grid; }
   .section { padding: 64px 0; }

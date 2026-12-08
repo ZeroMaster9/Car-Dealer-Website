@@ -173,6 +173,7 @@
         '<nav class="nav" id="nav"><ul>' +
           '<li class="models"><button class="navlink" id="models-btn" aria-expanded="false" aria-controls="models-panel"' + modelsOn + '>Models <i class="caret"></i></button>' + modelsPanel() + "</li>" +
           links +
+          '<li class="nav-cta"><a class="btn btn-sm btn-block" href="view-our-cars.html?book=1">Book a test drive</a></li>' +
         "</ul></nav>" +
         '<div class="head-actions">' +
           '<form class="head-search" role="search" action="view-our-cars.html" method="get"><label class="sr-only" for="hq">Search models</label><input id="hq" type="search" name="q" placeholder="Search models"></form>' +
