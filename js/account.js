@@ -57,9 +57,9 @@
           '<button class="btn btn-line btn-sm" type="button" id="out">Sign out</button>' +
           '<button class="btn btn-danger btn-sm" type="button" id="del">Delete account</button>' +
         "</div></div></div>" +
-      '<h2 style="margin-bottom:6px">Reservations</h2><p class="hint" style="margin:0 0 16px">A reference number you can quote on the phone.</p>' +
+      '<h2 style="margin-bottom:6px">Reservations</h2><p class="hint" style="margin:0 0 16px">A reference number you can quote on the phone. Demo only: saved in this browser, nothing is sent.</p>' +
       '<div id="reslist">' + reservations() + "</div>" +
-      '<h2 style="margin:40px 0 6px">Requests</h2><p class="hint" style="margin:0 0 16px">Test drives and service bookings made with this email.</p>' +
+      '<h2 style="margin:40px 0 6px">Requests</h2><p class="hint" style="margin:0 0 16px">Test drives and service bookings made with this email. Demo only: saved in this browser, nothing is sent.</p>' +
       '<div id="reqlist">' + requests() + "</div>";
 
     document.getElementById("out").onclick = function () { Zero.signOut(); location.href = "index.html"; };

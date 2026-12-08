@@ -168,7 +168,7 @@
         '<a href="service.html" class="hide-sm">Book a service</a>' +
       "</div></div>" +
       '<div class="head-bar wrap">' +
-        '<a class="brand" href="index.html"><img src="Images/download.png" alt="" width="34" height="24"><span>ZERO<em>Motors</em><small>Authorised MG dealer</small></span></a>' +
+        '<a class="brand" href="index.html"><img src="Images/download.png" alt="" width="34" height="24"><span>ZERO<em>Motors</em><small>Independent demo</small></span></a>' +
         '<button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span></button>' +
         '<nav class="nav" id="nav"><ul>' +
           '<li class="models"><button class="navlink" id="models-btn" aria-expanded="false" aria-controls="models-panel"' + modelsOn + '>Models <i class="caret"></i></button>' + modelsPanel() + "</li>" +
@@ -190,7 +190,7 @@
     return '' +
       '<div class="wrap"><div class="foot-grid">' +
         '<div class="about"><a class="foot-brand" href="index.html"><img src="Images/download.png" alt="">ZERO<em style="font-style:normal;color:#ff7285">Motors</em></a>' +
-          "<p>An MG dealer in Egypt: three showrooms, a service centre and the full MG line-up, from the MG GT to the Cyberster.</p>" +
+          "<p>An independent demo dealership site for MG in Egypt: three showrooms, a service centre and the full MG line-up, from the MG GT to the Cyberster. A portfolio build, not affiliated with MG.</p>" +
           '<p style="margin-top:16px"><a href="tel:16424" style="color:#fff;font-weight:600">Hotline 16424</a><br><a href="mailto:contact@zeromotors.example">contact@zeromotors.example</a></p></div>' +
         "<div><h4>Models</h4><ul>" + models + "</ul></div>" +
         "<div><h4>Buy &amp; own</h4><ul>" +
@@ -208,7 +208,7 @@
           '<li><a href="account.html">My account</a></li>' +
         "</ul></div>" +
       "</div>" +
-      '<div class="foot-bottom"><span>&copy; 2026 Zero Motors. A demo dealership site built with plain HTML, CSS and JavaScript.</span>' +
+      '<div class="foot-bottom"><span>&copy; 2026 Zero Motors. An independent demo dealership site built with plain HTML, CSS and JavaScript, not affiliated with MG.</span>' +
         '<span class="social"><a href="https://www.facebook.com/MGMotorEgypt/" target="_blank" rel="noopener" aria-label="Facebook">FB</a>' +
         '<a href="https://www.instagram.com/mgmotoregypt/" target="_blank" rel="noopener" aria-label="Instagram">IG</a>' +
         '<a href="https://www.youtube.com/channel/UCecsgHvtM78ZVf-9azMP2HQ" target="_blank" rel="noopener" aria-label="YouTube">YT</a></span>' +

@@ -164,6 +164,7 @@
     if (!u) {
       open("Sign in to reserve",
         "<p>Reservations are saved to your account, so you can change or cancel them later.</p>" +
+        '<p class="hint">Demo only: no account is created and nothing is sent.</p>' +
         '<p style="margin-top:18px"><a class="btn" href="sign-up.html?next=' + encodeURIComponent("view-our-cars.html?reserve=" + id) + '">Sign in or create an account</a></p>');
       return;
     }
@@ -182,7 +183,7 @@
             window.ZERO_PAINT.map(function (p) { return '<option value="' + p.id + '">' + Zero.esc(p.label) + "</option>"; }).join("") +
           "</select></div>" +
         "</div>" +
-        '<p class="hint">Reserving as ' + Zero.esc(u.email) + ". Nothing is charged online.</p>" +
+        '<p class="hint">Reserving as ' + Zero.esc(u.email) + ". Nothing is charged online. Demo only: the reservation stays in this browser and nothing is sent.</p>" +
         '<button class="btn btn-block" type="submit">Confirm reservation</button>' +
       "</form>");
     dlg.querySelector("#rform").addEventListener("submit", function (e) {
@@ -220,7 +221,7 @@
           '<div class="field"><label for="be">Email</label><input id="be" type="email" autocomplete="email" placeholder="you@example.com" required><div class="err"></div></div>' +
         "</div>" +
         '<button class="btn btn-block" type="submit">Request the drive</button>' +
-        '<p class="hint">Thirty minutes with the car. We confirm the slot on the phone number you leave.</p>' +
+        '<p class="hint">Thirty minutes with the car. Demo only: the request stays in this browser and nothing is sent, so please do not enter real contact details.</p>' +
       "</form>");
     dlg.querySelector("#bform").addEventListener("submit", function (e) {
       e.preventDefault();
